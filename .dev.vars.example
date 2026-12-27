@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local development.
+# At least 32 bytes. Generate one with: openssl rand -base64 48
+AUTH_TOKEN="replace-this-with-a-random-token-of-32-bytes-or-more"
+# Set to "false" if a local load test exceeds the limit.
+HTTP_IP_RATE_LIMIT_ENABLED="true"
